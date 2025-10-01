@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang=ko>
+  <head>
+    <title>Control Webcam</title>
+    <link rel="stylesheet" href="./stylesheets/style.css">
+  </head>
+  
+  <body align="center">
+    <h1> Control Webcam</h1>
+	<iframe src="http://10.10.20.48:5000/" width="680" height="400"></iframe>
+    </br></br>
+	<h2> 커맨드</h2>
+	</br></br>
+    &nbsp; &nbsp; <a href="/up"  target="response" style="font-size: 24px;">Up</a>
+    </br></br>
+	&nbsp; &nbsp; <a href="/left" target="response" style="font-size: 24px;">Left</a>
+	&nbsp; &nbsp; <a href="/clear" target="response" style="font-size: 24px;">Clear</a>
+	&nbsp; &nbsp; <a href="/right" target="response" style="font-size: 24px;">Right</a>
+	</br></br>
+	&nbsp; &nbsp; <a href="/down" target="response" style="font-size: 24px;">Down</a>
+    </br></br>
+	<h2>추후 다른 요소 추가 예정</h2>
+	</br></br>
+    
+	<iframe name="response" style="display:none;"></iframe>
+    
+    
+    <script src="javascripts/jquery-1.12.4.min.js"></script>
+    <!-- script src="//cdnjs.cloudflare.com/ajax/libs/annyang/2.6.0/annyang.min.js"></script -->
+    <script>
+      function led_on(){
+        document.getElementById("ld").src = "./images/onRed.gif";
+      }
+      
+      function led_off(){
+        document.getElementById("ld").src = "./images/offRed.gif";
+      }
+    </script>
+  </body>
+</html>
